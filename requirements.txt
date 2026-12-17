@@ -1,0 +1,16 @@
+pandas
+numpy
+openpyxl
+xlrd
+presidio-analyzer
+phonenumbers
+email-validator
+regex
+cryptography
+argon2-cffi
+pydantic
+orjson
+platformdirs
+pytest
+pytest-cov
+ruff
